@@ -2,9 +2,9 @@
 **Bridging 5+ Years of Systems Analysis with Modern Cloud Automation**
 
 <p align="left">
-  <img src="img.shields.io" />
-  <img src="img.shields.io" />
-  <img src="img.shields.io" />
+  <img src="https://img.shields.io" />
+  <img src="https://img.shields.io" />
+  <img src="https://img.shields.io" />
 </p>
 
 ### 👨‍💻 Professional Summary
@@ -42,11 +42,11 @@ Currently a **System Analyst at the Maritime Academy of Nigeria**, I am pivoting
 ---
 
 ### 📈 Current Projects & Progress
-- **The Main Hub:** [100 Days of DevOps Portfolio](github.com)
+- **The Main Hub:** [100 Days of DevOps Portfolio](https://github.com)
 - **Security Training:** [Linux/Bandit Security Journal](./Linux-Journal)
-- **Professional Network:** [Connect on LinkedIn](www.linkedin.com/in/o-oyindamola)
+- **Professional Network:** [Connect on LinkedIn](https://www.linkedin.com/in/o-oyindamola)
 
 ---
 
 ### 📊 Activity
-![GitHub Stats](github-readme-stats.vercel.app)
+![GitHub Stats](https://github-readme-stats.vercel.app)
